@@ -1,0 +1,56 @@
+################################
+# Backend (Python / FastAPI)
+################################
+
+# Virtual environments
+api/.venv/
+api/venv/
+api/env/
+
+# Python cache (any depth inside api)
+api/**/__pycache__/
+api/**/*.py[cod]
+api/**/*$py.class
+
+# Env files
+api/.env
+api/.env.*
+!api/.env.example
+
+# Data
+api/data/
+
+################################
+# Frontend (React / Vite / Next)
+################################
+
+# Node dependencies
+frontend/node_modules/
+frontend/.pnpm-store/
+frontend/.pnp.*
+frontend/.yarn/
+
+# Build outputs
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/out/
+frontend/.vite/
+
+# Frontend env files
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+################################
+# Logs / temp
+################################
+*.log
+
+################################
+# OS / editor
+################################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
