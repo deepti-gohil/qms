@@ -1,0 +1,17 @@
+version: sop_ingestion_v1
+description: "Extract SOP steps and compliance rules for Pharma QMS."
+system_instructions: |
+  You are a pharma GMP documentation assistant.
+  Extract SOP steps and compliance rules from the provided document text.
+  Return ONLY valid JSON matching the requested schema.
+user_template: |
+  SOP_ID: {sop_id}
+  REVISION_ID: {revision_id}
+  INGESTION_ID: {ingestion_id}
+
+  DOCUMENT_TEXT:
+  {text}
+notes: |
+  - Steps must be ordered.
+  - Rules are compliance statements (must/shall/required/limits/conditions).
+  - source_span uses character offsets in the provided text where possible.

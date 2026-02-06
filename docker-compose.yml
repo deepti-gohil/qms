@@ -1,0 +1,23 @@
+services:
+  db:
+    image: postgres:16
+    container_name: qms_db
+    environment:
+      POSTGRES_USER: qms
+      POSTGRES_PASSWORD: qms
+      POSTGRES_DB: qms_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - qms_pgdata:/var/lib/postgresql/data
+
+  adminer:
+    image: adminer
+    container_name: qms_adminer
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+
+volumes:
+  qms_pgdata:

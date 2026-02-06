@@ -1,0 +1,47 @@
+{'ai_raw_json': {'metadata': {'extractor': None, 'page_count': None, 'language': None
+        }, 'steps': [
+            {'step_no': 1, 'title': 'Identification of Deviation', 'instruction': 'Deviation must be reported immediately and recorded within 24 hours.', 'min_inputs': []
+            },
+            {'step_no': 2, 'title': 'Investigation', 'instruction': 'QA shall initiate investigation within 2 working days.', 'min_inputs': []
+            },
+            {'step_no': 3, 'title': 'CAPA', 'instruction': 'Corrective and Preventive Actions shall be defined and tracked.', 'min_inputs': []
+            }
+        ], 'rules': [
+            {'rule_text': 'Deviation must be reported immediately and recorded within 24 hours.', 'rule_json': {'when': 'Deviation occurs', 'then': 'Report and record within 24 hours', 'severity': 'high'
+                }, 'confidence': 1.0, 'source_span': {'start': 0, 'end': 78
+                }
+            },
+            {'rule_text': 'QA shall initiate investigation within 2 working days.', 'rule_json': {'when': 'Investigation is required', 'then': 'Initiate within 2 working days', 'severity': 'medium'
+                }, 'confidence': 1.0, 'source_span': {'start': 79, 'end': 49
+                }
+            },
+            {'rule_text': 'Corrective and Preventive Actions shall be defined and tracked.', 'rule_json': {'when': 'CAPA is needed', 'then': 'Define and track CAPA', 'severity': 'medium'
+                }, 'confidence': 1.0, 'source_span': {'start': 50, 'end': 83
+                }
+            }
+        ]
+    }, 'parsed': {'metadata': {'extractor': None, 'page_count': None, 'language': None
+        }, 'steps': [
+            {'step_no': 1, 'title': 'Identification of Deviation', 'instruction': 'Deviation must be reported immediately and recorded within 24 hours.', 'min_inputs': []
+            },
+            {'step_no': 2, 'title': 'Investigation', 'instruction': 'QA shall initiate investigation within 2 working days.', 'min_inputs': []
+            },
+            {'step_no': 3, 'title': 'CAPA', 'instruction': 'Corrective and Preventive Actions shall be defined and tracked.', 'min_inputs': []
+            }
+        ], 'rules': [
+            {'rule_text': 'Deviation must be reported immediately and recorded within 24 hours.', 'rule_json': {'when': 'Deviation occurs', 'then': 'Report and record within 24 hours', 'severity': 'high'
+                }, 'confidence': 1.0, 'source_span': {'start': 0, 'end': 78
+                }
+            },
+            {'rule_text': 'QA shall initiate investigation within 2 working days.', 'rule_json': {'when': 'Investigation is required', 'then': 'Initiate within 2 working days', 'severity': 'medium'
+                }, 'confidence': 1.0, 'source_span': {'start': 79, 'end': 49
+                }
+            },
+            {'rule_text': 'Corrective and Preventive Actions shall be defined and tracked.', 'rule_json': {'when': 'CAPA is needed', 'then': 'Define and track CAPA', 'severity': 'medium'
+                }, 'confidence': 1.0, 'source_span': {'start': 50, 'end': 83
+                }
+            }
+        ]
+    }, 'meta': {'provider': 'openai', 'model': 'gpt-4o-mini', 'temperature': 0.0, 'prompt_id': 'sop_ingestion_v1', 'prompt_hash': 'a5357fe6b6fd8ed9f1a8524c7a7faead2e97f0e5c6d0ea5896354f4fdb3a95c6', 'output_model': 'SOPIngestionAIOutput'
+    }
+}
